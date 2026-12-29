@@ -4,6 +4,11 @@
 #
 # Hi6250 EMUI 9.1 common blob extraction for LineageOS 23.2.
 
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[3] / 'tools' / 'extract-utils'))
+
 from extract_utils.fixups_blob import blob_fixup, blob_fixups_user_type
 from extract_utils.fixups_lib import lib_fixups
 from extract_utils.main import ExtractUtils, ExtractUtilsModule
