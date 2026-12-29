@@ -32,7 +32,7 @@ blob_fixups: blob_fixups_user_type = {
     ): blob_fixup().replace_needed('libui.so', 'libui-v28.so'),
     (
         "vendor/lib64/libbt-vendor-bcm.so",
-    ): blob_fixup().set_soname('libbt-vendor-bcm.so'),
+    ): blob_fixup().fix_soname(),
     (
         "vendor/lib/libwvhidl.so",
     ): blob_fixup().replace_needed('libprotobuf-cpp-lite.so', 'libprotobuf-cpp-lite-v29.so'),
