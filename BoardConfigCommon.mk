@@ -98,7 +98,7 @@ BOARD_USES_LIBBT_WRAPPER := true
 TARGET_DISABLE_TRIPLE_BUFFERING := true
 
 # Kernel Source
-TARGET_KERNEL_CONFIG := merge_hi6250_defconfig
+TARGET_KERNEL_CONFIG := phenix_defconfig
 TARGET_KERNEL_SOURCE := kernel/huawei/hi6250-9
 
 # Lights
