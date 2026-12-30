@@ -429,8 +429,6 @@ vendor/lib/lib_factory_interface.so
 vendor/lib/lib_mmi_interface.so
 vendor/lib/libc_secshared.so
 vendor/lib/libconn_factory_test.so
-vendor/lib/libfaccommon_share.so
-vendor/lib/libfacsignedapi_share.so
 vendor/lib/libhivwservice.so
 vendor/lib/libhuaweicust.so
 vendor/lib/libjtag_wdt_ctrl.so
@@ -441,8 +439,6 @@ vendor/lib64/lib_factory_interface.so
 vendor/lib64/lib_mmi_interface.so
 vendor/lib64/libc_secshared.so
 vendor/lib64/libconn_factory_test.so
-vendor/lib64/libfaccommon_share.so
-vendor/lib64/libfacsignedapi_share.so
 vendor/lib64/libhivwservice.so
 vendor/lib64/libhuaweicust.so
 vendor/lib64/libjtag_wdt_ctrl.so
@@ -612,7 +608,6 @@ vendor/bin/syna_155A_ta_lldp.sec
 vendor/bin/teecd
 vendor/bin/tlogcat
 vendor/lib/hw/vendor.huawei.hardware.libteec@2.0-impl.so
-vendor/lib/libc_secshared.so
 vendor/lib/libkeymaster3_attestation.so
 vendor/lib/libstorekeybox.so
 vendor/lib/libteec.so
@@ -620,9 +615,7 @@ vendor/lib/libteec_eid.so
 vendor/lib/libteec_vendor.so
 vendor/lib/vendor.huawei.hardware.libteec@2.0.so
 vendor/lib64/hw/vendor.huawei.hardware.libteec@2.0-impl.so
-vendor/lib64/libc_secshared.so
 vendor/lib64/libkeymaster3_attestation.so
-vendor/lib64/libstorekeybox.so
 vendor/lib64/libstorekeybox.so
 vendor/lib64/libteec.so
 vendor/lib64/libteec_eid.so
