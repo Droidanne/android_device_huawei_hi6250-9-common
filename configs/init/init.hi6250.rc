@@ -174,7 +174,7 @@ on init
 
     # sets up initial cpusets for ActivityManager
     mkdir /dev/cpuset
-    mount cgroup none /dev/cpuset cpuset,cpuset_noprefix
+    mount cgroup none /dev/cpuset cpuset,cpuset_noprefix,cpuset_v2_mode
 
     # this ensures that the cpusets are present and usable, but the device's
     # init.rc must actually set the correct cpus
