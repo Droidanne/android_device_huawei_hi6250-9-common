@@ -217,8 +217,7 @@ PRODUCT_PACKAGES += \
     libimonitor \
     libxcollie
     
-# Vibrator
-PRODUCT_PACKAGES += \
+# Legacy vibrator and Trust HIDL services are omitted until Android 16-compatible implementations are ported.
 
 # WiFi
 PRODUCT_PACKAGES += \
@@ -363,9 +362,6 @@ PRODUCT_PACKAGES += \
 
 # Treble
 PRODUCT_USE_VNDK_OVERRIDE := true
-
-# Trust
-PRODUCT_PACKAGES += \
 
 # VNDK
 PRODUCT_PACKAGES += \
