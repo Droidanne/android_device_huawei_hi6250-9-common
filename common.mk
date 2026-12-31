@@ -198,9 +198,9 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     android.hardware.light-service.huawei
 
-# Livedisplay
-PRODUCT_PACKAGES += \
-    vendor.lineage.livedisplay@2.1-service.hisi
+# LiveDisplay
+# The legacy HiSilicon HIDL service targets interfaces removed in LineageOS 23.2.
+# Reintroduce this feature after porting the service to the current AIDL interface.
 
 # Linker
 PRODUCT_COPY_FILES += \
