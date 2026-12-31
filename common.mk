@@ -109,7 +109,7 @@ PRODUCT_PACKAGES += \
 
 # FM
 PRODUCT_PACKAGES += \
-    HwFMApp2 \
+    FMApp2-Hisi \
     hisi.fmradio
 
 # Folio
