@@ -81,7 +81,6 @@ PRODUCT_PACKAGES += \
     android.hardware.camera.provider@2.4-impl
 
 PRODUCT_PACKAGES += \
-    libstdc++.vendor \
     libui_shim.vendor
 
 # DRM
@@ -220,12 +219,9 @@ PRODUCT_PACKAGES += \
     
 # Vibrator
 PRODUCT_PACKAGES += \
-    android.hardware.vibrator@1.0-impl \
-    android.hardware.vibrator@1.0-service
 
 # WiFi
 PRODUCT_PACKAGES += \
-    libshim_binder \
     android.hardware.wifi@1.2.vendor \
     android.hardware.wifi.hostapd@1.0.vendor \
     android.hardware.wifi.supplicant@1.1.vendor
@@ -370,7 +366,6 @@ PRODUCT_USE_VNDK_OVERRIDE := true
 
 # Trust
 PRODUCT_PACKAGES += \
-    vendor.lineage.trust@1.0-service
 
 # VNDK
 PRODUCT_PACKAGES += \
