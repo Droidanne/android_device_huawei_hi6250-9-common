@@ -7,8 +7,8 @@
 ## Common Path
 COMMON_PATH := device/huawei/hi6250-9-common
 
-# error: overriding commands for target 
-# Fix charger animation conflit
+# Huawei vendor init scripts intentionally override generic Soong-generated
+# Keymaster and Secure Element init scripts with device-specific service settings.
 BUILD_BROKEN_DUP_RULES := true
 
 # Build System
