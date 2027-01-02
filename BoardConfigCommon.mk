@@ -119,6 +119,9 @@ TARGET_RECOVERY_PIXEL_FORMAT := BGRA_8888
 BOARD_PROVIDES_LIBRIL := true
 ENABLE_VENDOR_RIL_SERVICE := true
 
+# OTA (the build system defaults to A/B when this is unset)
+AB_OTA_UPDATER := false
+
 # Releasetools
 TARGET_RELEASETOOLS_EXTENSIONS := $(COMMON_PATH)/tools
 

@@ -40,6 +40,12 @@ blob_fixups: blob_fixups_user_type = {
         "vendor/etc/init/android.hardware.secure_element@1.0-service.rc",
     ): blob_fixup().regex_replace(r'android.hardware.secure_element@1.0-service', r'android.hardware.secure_element@1.0-service.hisi'),
     (
+        "vendor/etc/init/android.hardware.drm@1.1-service.widevine.rc",
+    ): blob_fixup().regex_replace(r'( +interface android\.hardware\.drm@1\.)1(::I(?:Crypto|Drm)Factory widevine\n)', r'\g<1>0\g<2>\g<1>1\g<2>'),
+    (
+        "vendor/etc/init/vendor.huawei.hardware.fm@1.0-service.rc",
+    ): blob_fixup().regex_replace(r' +interface vendor\.huawei\.hardware\.fm@1\.0::IFmControl default\n', ''),
+    (
         "vendor/bin/hostapd_hisi",
     ): blob_fixup().add_needed('libshim_binder.so'),
     (
